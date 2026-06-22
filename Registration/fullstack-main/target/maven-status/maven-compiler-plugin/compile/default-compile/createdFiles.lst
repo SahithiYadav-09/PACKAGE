@@ -1,0 +1,6 @@
+com\drdl\controller\StudentController.class
+com\drdl\controller\StudentRequest.class
+com\drdl\controller\dataSource.class
+com\drdl\controller\ForgotPasswordRequest.class
+com\drdl\DrdlserverApplication.class
+com\drdl\controller\ChangePasswordRequest.class
